@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c30cpm2tu66y2"]
+
+[ext_resource type="PackedScene" uid="uid://1x5v2og6yriv" path="res://scenes/menu_ui.tscn" id="1_vrre2"]
+
+[node name="menu_scene" type="Node3D" unique_id=1140895059]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2070960883]
+
+[node name="Control" parent="CanvasLayer" unique_id=1914734551 instance=ExtResource("1_vrre2")]

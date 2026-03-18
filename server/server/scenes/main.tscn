@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://drudltwprakwm"]
+
+[ext_resource type="Script" uid="uid://xyqqybmnlctp" path="res://scripts/Server.cs" id="1_o5qli"]
+
+[node name="Node" type="Node" unique_id=1345542830]
+
+[node name="Server" type="Node" parent="." unique_id=404615627]
+script = ExtResource("1_o5qli")

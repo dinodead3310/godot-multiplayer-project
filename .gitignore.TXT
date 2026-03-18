@@ -1,0 +1,28 @@
+# Godot 4+
+.godot/
+
+# Imports
+.import/
+
+# Exported builds
+export_presets.cfg
+*.pck
+
+# Mono / C#
+.mono/
+data_*/
+mono_crash.*.json
+
+# Build results
+bin/
+obj/
+
+# IDE
+.vscode/
+.idea/
+*.csproj.user
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
